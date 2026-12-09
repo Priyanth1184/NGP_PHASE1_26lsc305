@@ -4,3 +4,13 @@ class Main{
  
       }
     }
+
+
+import java.util.*;
+class Main{
+ public static void main (String[] args) {
+ Scanner obj=new Scanner(System.in);
+ int a=obj.nextInt();
+ system.out.print(a%10);
+   }
+ }
