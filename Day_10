@@ -1,3 +1,4 @@
+1.
 class Grandfather
 {
     void get1();
@@ -23,3 +24,47 @@ class Main
     }
 }
 }
+
+2.
+class Grandfather 
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+
+    {
+        System.out.println("Gold");
+    }
+}
+class child extends Father
+{
+    void gen3()
+    {
+       System.out.println("Diamond"); 
+    }
+}
+class Main{
+    public static void main(String[] args){
+        System.out.println("Multilevel inheritance");
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        child c = new child();
+        System.out.println("Grandfather properties");
+        g.gen1();
+        System.out.println("Father properties");
+        f.gen1();
+        f.gen2();
+        System.out.println("Son properties");
+        c.gen1();                                                                                                                             
+        c.gen2();
+        c.gen3();
+        
+    }
+}
+
+3.
