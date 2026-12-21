@@ -1,1 +1,82 @@
+1.
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.5);
+        obj.add('a');
+        obj.add("hello");
+        System.out.print(obj);
+    }
+}
 
+2.
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        obj.add(2.5);
+        System.out.print(obj);
+    }
+}
+
+3.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc = new Scanner(System.in);
+        int n  = sc.nextInt();
+        for(int i = 0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+    }
+}
+4.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        System.out.println("ADD TWO ELEMENT.");
+        obj.add(10);
+        obj.add(20);
+        System.out.println(obj);
+        System.out.println("ADD THE ELEMENT AT THE FIRST PLACE.");
+        obj.addFirst(5);
+        System.out.println(obj);
+        System.out.println("ADD THE ELEMENT AT THE LAST PLACE.");
+        obj.addLast(30);
+        System.out.println(obj);
+        System.out.println("PRINT A PARTICULAR ELEMENT BY USING THEIR INDEX VALUE.");
+        System.out.println(obj.get(1));
+        System.out.println("PRINT THE FIRST ELEMENT.");
+        System.out.println(obj.getFirst());
+        System.out.println("PRINT THE LAST ELEMENT.");
+        System.out.println(obj.getLast());
+        System.out.println("MODIFY THE VALUE BY USING THE INDEX.");
+        obj.set(1, 100);
+        System.out.println(obj);
+        System.out.println("REMOVE A PARTICULAR BY USING THE INDEX.");
+        obj.remove(2);
+        System.out.println(obj);
+        System.out.println("REMOVE THE FIRST ELEMENT.");
+        obj.removeFirst();
+        System.out.println(obj);
+        System.out.println("REMOVE THE LAST ELEMENT.");
+        obj.removeLast();
+        System.out.println(obj);
+        System.out.println("CHECK WETHER THE ELEMENT PRESENT IN THE LINKEDLIST BY USING THE CONTAIN WITH THE TARGET VALUE.");
+        System.out.println(obj.contains(100));
+        System.out.println("FIND THE SIZE OF THE LINKEDLIST BY USING THE SIZE().");
+        System.out.println(obj.size());
+        System.out.println("CLEAR ALL THE ELEMENT BY USING THE CLEAR().");
+        obj.clear();
+        System.out.println(obj);
+         System.out.println("CHECK WETHER THE LINKEDLIST IS EMPTY OR NOT.");
+        System.out.println(obj.isEmpty());
+    }
+}
